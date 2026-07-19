@@ -41,7 +41,9 @@ const server = http.createServer((req, res) => {
   let urlPath = decodeURIComponent(req.url.split("?")[0]);
 
   // Speech-to-text: browser POSTs recorded audio bytes; we forward to OpenAI.
-  if (req.method === "POST" && urlPath === "/transcribe") {
+  // Same path as the Vercel serverless function (api/transcribe.js) so the client
+  // code is identical in local dev and production.
+  if (req.method === "POST" && (urlPath === "/api/transcribe" || urlPath === "/transcribe")) {
     handleTranscribe(req, res);
     return;
   }

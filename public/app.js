@@ -233,7 +233,7 @@ async function onRecStop(my) {
   const blob = recChunks.length ? new Blob(recChunks, { type: recChunks[0].type || "audio/webm" }) : null;
   try {
     if (blob && blob.size > 0) {
-      const r = await fetch("/transcribe", {
+      const r = await fetch("/api/transcribe", {
         method: "POST",
         headers: { "Content-Type": blob.type || "audio/webm" },
         body: blob,
