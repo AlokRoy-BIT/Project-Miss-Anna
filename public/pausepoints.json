@@ -1,0 +1,15 @@
+[
+  {
+    "id": "needwant",
+    "time": 37.6,
+    "prompt": "Your turn! What should Mira choose — fix the window, or buy a dress?",
+    "expect": ["fix window", "fix the window", "fixing the window", "fix", "window", "fix it"],
+    "keywords": ["window", "fix", "repair"],
+    "remediationPrompt": "Think again! Mira is cold. What does she really NEED?",
+    "remediationAudio": "assets/remediation/needwant.mp3",
+    "maxRemediation": 1,
+    "minSpeakMs": 300,
+    "silenceMs": 1000,
+    "maxListenMs": 9000
+  }
+]

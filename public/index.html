@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Class with Ms. Anna</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="stage">
+      <video id="video" src="assets/Anna-final.mp4" playsinline preload="auto"></video>
+
+      <!-- Foxy (Ms. Anna's assistant): slides in from the left for remediation. -->
+      <div id="foxy" class="off">
+        <img id="foxyBack" class="foxy-img" src="assets/foxy/closed.png" alt="Foxy" />
+        <img id="foxyFront" class="foxy-img" src="assets/foxy/closed.png" alt="" />
+      </div>
+
+      <!-- Foxy's animated speech bubble (instruction text). -->
+      <div id="foxyBubble"><span id="foxyBubbleText"></span></div>
+
+      <!-- Start overlay (needed for autoplay + mic permission gesture) -->
+      <div id="startOverlay" class="overlay">
+        <div class="card">
+          <h1>👩‍🏫 Class with Ms. Anna</h1>
+          <p>Ms. Anna will talk to you. When she pauses, it's your turn to answer out loud!</p>
+          <button id="startBtn">▶ Start</button>
+          <p class="hint">Please allow the microphone.</p>
+        </div>
+      </div>
+
+      <!-- At pause points: a simple mic icon + animated "Speak", centered at the bottom. -->
+      <div id="listenOverlay" class="hidden" aria-live="polite">
+        <div id="micBox">
+          <div id="micBtn">
+            <svg class="mic-glyph" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="9" y="2" width="6" height="12" rx="3" />
+              <path d="M6 11a1 1 0 0 1 2 0 4 4 0 0 0 8 0 1 1 0 0 1 2 0 6 6 0 0 1-5 5.92V20h2.5a1 1 0 0 1 0 2h-7a1 1 0 0 1 0-2H11v-3.08A6 6 0 0 1 6 11Z" />
+            </svg>
+          </div>
+          <div id="speakText">Speak</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

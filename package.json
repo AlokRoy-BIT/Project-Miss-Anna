@@ -1,0 +1,13 @@
+{
+  "name": "interactive-video",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Interactive lesson video that pauses at set points and waits for a spoken reply",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
